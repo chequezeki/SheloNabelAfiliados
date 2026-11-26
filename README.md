@@ -1,3 +1,11 @@
+# Shelo Nabel Afiliados
+
+Sitio web para afiliados de Shelo Nabel, hecho con Next.js.
+
+Autor: **Ezequiel Olivera Reyes** ([@jaguarOR](https://github.com/jaguarOR)), Ingeniería en Computación, UNAM FES Aragón.
+
+## Desarrollo
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
